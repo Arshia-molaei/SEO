@@ -19,9 +19,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Estedad:wght@100..900&display=swap" rel="stylesheet">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
@@ -59,16 +56,9 @@
       --max-width: 1200px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 80px;
-    }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 
     body {
       font-family: var(--fa);
@@ -78,25 +68,13 @@
       overflow-x: hidden;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
-    ::selection {
-      background: var(--accent);
-      color: var(--dark);
-    }
+    ::selection { background: var(--accent); color: var(--dark); }
 
     .container {
       width: min(var(--max-width), calc(100% - 2 * var(--padding)));
       margin-inline: auto;
-    }
-
-    .english {
-      font-family: var(--en);
-      direction: ltr;
-      unicode-bidi: isolate;
     }
 
     .eyebrow {
@@ -118,10 +96,7 @@
       background: currentColor;
     }
 
-    .section-title {
-      max-width: 750px;
-      margin-bottom: 48px;
-    }
+    .section-title { max-width: 750px; margin-bottom: 48px; }
 
     .section-title h2 {
       margin-top: 14px;
@@ -138,7 +113,6 @@
     }
 
     /* HERO */
-
     .hero {
       position: relative;
       min-height: 100svh;
@@ -213,12 +187,7 @@
       line-height: 2.2;
     }
 
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 13px;
-      margin-top: 38px;
-    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 38px; }
 
     .button {
       min-height: 51px;
@@ -232,25 +201,10 @@
       transition: .25s;
     }
 
-    .button-primary {
-      color: var(--dark);
-      background: var(--accent);
-    }
-
-    .button-primary:hover {
-      background: var(--light);
-      transform: translateY(-3px);
-    }
-
-    .button-secondary {
-      border: 1px solid var(--border);
-      color: var(--paper);
-    }
-
-    .button-secondary:hover {
-      background: rgba(168, 230, 230, .1);
-      transform: translateY(-3px);
-    }
+    .button-primary { color: var(--dark); background: var(--accent); }
+    .button-primary:hover { background: var(--light); transform: translateY(-3px); }
+    .button-secondary { border: 1px solid var(--border); color: var(--paper); }
+    .button-secondary:hover { background: rgba(168, 230, 230, .1); transform: translateY(-3px); }
 
     .hero-bottom {
       display: flex;
@@ -267,11 +221,7 @@
     }
 
     /* ABOUT */
-
-    .about {
-      padding: 130px 0;
-      background: var(--dark);
-    }
+    .about { padding: 130px 0; background: var(--dark); }
 
     .about-grid {
       display: grid;
@@ -280,7 +230,6 @@
       align-items: start;
     }
 
-    /* هدینگ بخش درباره من: چسبیده و ثابت با پس‌زمینه یکدست */
     .about-heading {
       position: sticky;
       top: 100px;
@@ -325,12 +274,7 @@
     }
 
     /* HORIZONTAL PRESENTATION */
-
-    .horizontal-section {
-      position: relative;
-      height: auto;
-      background: var(--dark);
-    }
+    .horizontal-section { position: relative; height: auto; background: var(--dark); }
 
     .horizontal-sticky {
       position: sticky;
@@ -351,9 +295,7 @@
       margin: 0 auto 25px;
     }
 
-    .horizontal-heading .eyebrow {
-      color: var(--accent);
-    }
+    .horizontal-heading .eyebrow { color: var(--accent); }
 
     .horizontal-heading h2 {
       margin-top: 12px;
@@ -387,8 +329,6 @@
       will-change: transform;
       transform: translate3d(0, 0, 0);
     }
-
-    /* هر اسلاید یک صفحه کامل است، نه کارت */
 
     .slide {
       flex: 0 0 100vw;
@@ -468,11 +408,7 @@
     }
 
     /* BUSINESS GROWTH */
-
-    .growth {
-      padding: 130px 0;
-      background: var(--dark);
-    }
+    .growth { padding: 130px 0; background: var(--dark); }
 
     .growth-intro {
       display: grid;
@@ -490,11 +426,7 @@
       color: var(--paper);
     }
 
-    .growth-intro p {
-      color: var(--muted);
-      font-size: 15px;
-      line-height: 2.2;
-    }
+    .growth-intro p { color: var(--muted); font-size: 15px; line-height: 2.2; }
 
     .growth-stage {
       display: grid;
@@ -505,78 +437,33 @@
       border-top: 1px solid var(--border);
     }
 
-    .growth-stage:last-child {
-      border-bottom: 1px solid var(--border);
-    }
+    .growth-stage:last-child { border-bottom: 1px solid var(--border); }
 
-    .growth-number {
-      color: var(--accent);
-      font-family: var(--en);
-      font-size: 13px;
-    }
+    .growth-number { color: var(--accent); font-family: var(--en); font-size: 13px; }
 
-    .growth-stage h3 {
-      font-size: 21px;
-      font-weight: 650;
-      color: var(--paper);
-    }
+    .growth-stage h3 { font-size: 21px; font-weight: 650; color: var(--paper); }
 
-    .growth-stage p {
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 2.2;
-    }
+    .growth-stage p { color: var(--muted); font-size: 13px; line-height: 2.2; }
 
     /* APPROACH */
+    .approach { padding: 120px 0; background: var(--dark); }
 
-    .approach {
-      padding: 120px 0;
-      background: var(--dark);
-    }
+    .approach-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 45px; }
 
-    .approach-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 45px;
-    }
+    .approach-item { padding-top: 20px; border-top: 1px solid rgba(230, 247, 247, .3); }
 
-    .approach-item {
-      padding-top: 20px;
-      border-top: 1px solid rgba(230, 247, 247, .3);
-    }
+    .approach-item span { color: var(--accent); font-family: var(--en); font-size: 12px; }
 
-    .approach-item span {
-      color: var(--accent);
-      font-family: var(--en);
-      font-size: 12px;
-    }
+    .approach-item h3 { margin-top: 25px; font-size: 22px; font-weight: 650; color: var(--paper); }
 
-    .approach-item h3 {
-      margin-top: 25px;
-      font-size: 22px;
-      font-weight: 650;
-      color: var(--paper);
-    }
-
-    .approach-item p {
-      margin-top: 13px;
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 2.2;
-    }
+    .approach-item p { margin-top: 13px; color: var(--muted); font-size: 13px; line-height: 2.2; }
 
     /* GEO */
+    .geo { padding: 130px 0; background: var(--mid); color: var(--paper); overflow: hidden; }
 
-    .geo {
-      padding: 130px 0;
-      background: var(--mid);
-      color: var(--paper);
-      overflow: hidden;
-    }
+    .geo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
 
-    .geo .eyebrow {
-      color: var(--light);
-    }
+    .geo .eyebrow { color: var(--light); }
 
     .geo h2 {
       margin-top: 18px;
@@ -593,9 +480,7 @@
       line-height: 2.3;
     }
 
-    .geo-list {
-      border-top: 1px solid rgba(230, 247, 247, .3);
-    }
+    .geo-list { border-top: 1px solid rgba(230, 247, 247, .3); }
 
     .geo-row {
       display: grid;
@@ -605,29 +490,14 @@
       border-bottom: 1px solid rgba(230, 247, 247, .3);
     }
 
-    .geo-row span {
-      color: var(--light);
-      font-family: var(--en);
-      font-size: 12px;
-    }
+    .geo-row span { color: var(--light); font-family: var(--en); font-size: 12px; }
 
-    .geo-row p {
-      font-size: 14px;
-      line-height: 2;
-    }
+    .geo-row p { font-size: 14px; line-height: 2; }
 
     /* EXPERIENCE */
+    .experience { padding: 120px 0; background: var(--dark); }
 
-    .experience {
-      padding: 120px 0;
-      background: var(--dark);
-    }
-
-    .experience-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 90px;
-    }
+    .experience-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; }
 
     .experience h2 {
       margin-top: 14px;
@@ -636,19 +506,9 @@
       color: var(--paper);
     }
 
-    .experience p {
-      margin-top: 18px;
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 2.3;
-    }
+    .experience p { margin-top: 18px; color: var(--muted); font-size: 14px; line-height: 2.3; }
 
-    .tools {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px 22px;
-      margin-top: 28px;
-    }
+    .tools { display: flex; flex-wrap: wrap; gap: 12px 22px; margin-top: 28px; }
 
     .tools span {
       padding-bottom: 7px;
@@ -659,16 +519,11 @@
     }
 
     /* CONTACT */
+    .contact { padding: 130px 0 90px; background: var(--dark); color: var(--paper); }
 
-    .contact {
-      padding: 130px 0 90px;
-      background: var(--dark);
-      color: var(--paper);
-    }
+    .contact-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 80px; }
 
-    .contact .eyebrow {
-      color: var(--accent);
-    }
+    .contact .eyebrow { color: var(--accent); }
 
     .contact h2 {
       max-width: 700px;
@@ -695,9 +550,7 @@
       direction: ltr;
     }
 
-    .contact-links {
-      border-top: 1px solid var(--dark-border);
-    }
+    .contact-links { border-top: 1px solid var(--dark-border); }
 
     .contact-link {
       display: flex;
@@ -710,14 +563,9 @@
       transition: color .2s;
     }
 
-    .contact-link:hover {
-      color: var(--accent);
-    }
+    .contact-link:hover { color: var(--accent); }
 
-    .contact-link span:last-child {
-      color: var(--accent);
-      font-family: var(--en);
-    }
+    .contact-link span:last-child { color: var(--accent); font-family: var(--en); }
 
     .whatsapp-icon {
       width: 19px;
@@ -728,12 +576,7 @@
     }
 
     /* FOOTER */
-
-    .footer {
-      padding: 25px var(--padding);
-      background: var(--dark);
-      color: var(--muted);
-    }
+    .footer { padding: 25px var(--padding); background: var(--dark); color: var(--muted); }
 
     .footer-inner {
       width: min(var(--max-width), 100%);
@@ -747,90 +590,40 @@
       font-size: 11px;
     }
 
-    .footer-name {
-      color: var(--accent);
-      letter-spacing: 1px;
-    }
+    .footer-name { color: var(--accent); letter-spacing: 1px; }
 
     /* REVEAL */
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity .7s ease, transform .7s ease;
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
 
     /* RESPONSIVE */
-
     @media (max-width: 900px) {
-      .about-grid,
-      .geo-grid,
-      .experience-grid,
-      .contact-grid {
+      .about-grid, .geo-grid, .experience-grid, .contact-grid {
         grid-template-columns: 1fr;
         gap: 45px;
       }
 
-      .about-heading {
-        position: static;
-        padding: 0;
-        background: transparent;
-      }
+      .about-heading { position: static; padding: 0; background: transparent; }
+      .about-heading::before { display: none; }
 
-      .about-heading::before {
-        display: none;
-      }
+      .growth-intro { grid-template-columns: 1fr; gap: 20px; }
 
-      .growth-intro {
-        grid-template-columns: 1fr;
-        gap: 20px;
-      }
-
-      .slide-inner {
-        grid-template-columns: .7fr 1.3fr;
-        gap: 40px;
-      }
+      .slide-inner { grid-template-columns: .7fr 1.3fr; gap: 40px; }
     }
 
     @media (max-width: 650px) {
-      :root {
-        --padding: 22px;
-      }
+      :root { --padding: 22px; }
 
-      .hero {
-        min-height: 90svh;
-        padding-top: 130px;
-      }
+      .hero { min-height: 90svh; padding-top: 130px; }
+      .hero h1, .hero h1 span { letter-spacing: -1px; }
+      .hero-bottom { margin-top: 70px; }
 
-      .hero h1,
-      .hero h1 span {
-        letter-spacing: -1px;
-      }
-
-      .hero-bottom {
-        margin-top: 70px;
-      }
-
-      .about,
-      .growth,
-      .approach,
-      .geo,
-      .experience,
-      .contact {
+      .about, .growth, .approach, .geo, .experience, .contact {
         padding-top: 85px;
         padding-bottom: 85px;
       }
 
-      /* موبایل: اسلایدها با لمس جابه‌جا می‌شوند */
-
-      .horizontal-section {
-        height: auto !important;
-      }
+      .horizontal-section { height: auto !important; }
 
       .horizontal-sticky {
         position: relative;
@@ -846,13 +639,9 @@
         scrollbar-width: none;
       }
 
-      .horizontal-window::-webkit-scrollbar {
-        display: none;
-      }
+      .horizontal-window::-webkit-scrollbar { display: none; }
 
-      .horizontal-track {
-        transform: none !important;
-      }
+      .horizontal-track { transform: none !important; }
 
       .slide {
         flex-basis: 100vw;
@@ -862,50 +651,23 @@
         padding: 25px var(--padding);
       }
 
-      .slide-inner {
-        grid-template-columns: 1fr;
-        gap: 30px;
-      }
+      .slide-inner { grid-template-columns: 1fr; gap: 30px; }
+      .slide-title { font-size: 38px; }
+      .slide-description { font-size: 14px; }
 
-      .slide-title {
-        font-size: 38px;
-      }
+      .growth-stage { grid-template-columns: 40px 1fr; gap: 10px 15px; }
+      .growth-stage p { grid-column: 2; }
 
-      .slide-description {
-        font-size: 14px;
-      }
-
-      .growth-stage {
-        grid-template-columns: 40px 1fr;
-        gap: 10px 15px;
-      }
-
-      .growth-stage p {
-        grid-column: 2;
-      }
-
-      .approach-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
-      }
-
-      .footer-inner {
-        flex-direction: column;
-      }
+      .approach-grid { grid-template-columns: 1fr; gap: 35px; }
+      .footer-inner { flex-direction: column; }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
+      *, *::before, *::after {
         scroll-behavior: auto !important;
         transition-duration: .01ms !important;
       }
-
-      .reveal {
-        opacity: 1;
-        transform: none;
-      }
+      .reveal { opacity: 1; transform: none; }
     }
   </style>
 </head>
@@ -915,13 +677,11 @@
   <main>
 
     <!-- HERO -->
-
     <section class="hero" id="home">
       <div class="hero-content">
-
         <div class="hero-label">
           <span class="status-dot"></span>
-          SEO & DIGITAL MARKETING
+          SEO &amp; DIGITAL MARKETING
         </div>
 
         <h1>
@@ -940,7 +700,6 @@
             حوزه‌های فعالیت
             <span>←</span>
           </a>
-
           <a href="#contact" class="button button-secondary">
             ارتباط با ما
           </a>
@@ -950,15 +709,12 @@
           <span>SEO / STRATEGY / GROWTH</span>
           <span>SCROLL TO EXPLORE ↓</span>
         </div>
-
       </div>
     </section>
 
     <!-- ABOUT -->
-
     <section class="about" id="about">
       <div class="container about-grid">
-
         <div class="about-heading reveal">
           <span class="eyebrow">ABOUT US</span>
           <h2>بازاریابی دیجیتال، فراتر از دیده‌شدن</h2>
@@ -971,35 +727,29 @@
             فقط حضور نداشته باشند، بلکه بتوانند مخاطب مناسب را جذب کنند
             و به رسیدن به اهداف تجاری کمک کنند.
           </p>
-
           <p>
             برای شروع هر پروژه، ابتدا وضعیت فعلی را بررسی می‌کنیم:
             سایت چه وضعیتی دارد؟ کاربران از چه مسیرهایی وارد می‌شوند؟
             رقبا چه کاری انجام می‌دهند؟ کدام صفحات فرصت رشد دارند؟
             و چه موانعی جلوی جذب مشتری یا فروش را گرفته‌اند؟
           </p>
-
           <p>
             بعد از این بررسی، اقدامات را اولویت‌بندی می‌کنیم.
             ممکن است مسئله اصلی یک صفحه محصول ضعیف باشد،
             یا ساختار نامناسب سایت، محتوای ناکافی،
             دیده‌نشدن در نتایج جست‌وجو یا عملکرد نامناسب یک کانال فروش.
           </p>
-
           <div class="about-note">
             هدف، انجام کارهای بیشتر نیست؛ پیدا کردن کارهایی است
             که واقعاً به جذب مشتری و رشد کسب‌وکار کمک می‌کنند.
           </div>
         </div>
-
       </div>
     </section>
 
     <!-- EXPERTISE SLIDES -->
-
     <section class="horizontal-section" id="expertise">
       <div class="horizontal-sticky">
-
         <div class="horizontal-heading">
           <span class="eyebrow">WHAT WE DO</span>
           <h2>حوزه‌های فعالیت ما</h2>
@@ -1144,21 +894,17 @@
           <div class="progress-track"><span></span></div>
           <span>SCROLL TO MOVE RIGHT</span>
         </div>
-
       </div>
     </section>
 
     <!-- BUSINESS GROWTH PROCESS -->
-
     <section class="growth" id="growth">
       <div class="container">
-
         <div class="growth-intro reveal">
           <div>
             <span class="eyebrow">BUSINESS GROWTH</span>
             <h2>برای رشد یک کسب‌وکار چه کارهایی انجام می‌شود؟</h2>
           </div>
-
           <p>
             رشد آنلاین فقط با افزایش بازدید اتفاق نمی‌افتد.
             باید مشخص شود مخاطب از کجا وارد می‌شود،
@@ -1217,15 +963,12 @@
             بر اساس این اطلاعات، برنامه اصلاح می‌شود.
           </p>
         </div>
-
       </div>
     </section>
 
     <!-- MARKETPLACE SLIDES -->
-
     <section class="horizontal-section" id="marketplace">
       <div class="horizontal-sticky">
-
         <div class="horizontal-heading">
           <span class="eyebrow">MARKETPLACE MARKETING</span>
           <h2>بازاریابی و فروش در مارکت‌پلیس‌ها</h2>
@@ -1308,19 +1051,15 @@
           <div class="progress-track"><span></span></div>
           <span>SCROLL TO MOVE RIGHT</span>
         </div>
-
       </div>
     </section>
 
     <!-- GEO -->
-
     <section class="geo" id="geo">
       <div class="container geo-grid">
-
         <div class="reveal">
           <span class="eyebrow">GENERATIVE ENGINE OPTIMIZATION</span>
           <h2>دیده‌شدن برند در پاسخ‌های هوش مصنوعی</h2>
-
           <p class="geo-description">
             کاربران فقط از گوگل برای پیدا کردن اطلاعات استفاده نمی‌کنند.
             ابزارهای هوش مصنوعی هم به مسیر جدیدی برای شناخت محصولات،
@@ -1331,36 +1070,29 @@
         </div>
 
         <div class="geo-list reveal">
-
           <div class="geo-row">
             <span>01</span>
             <p>بررسی می‌کنیم وقتی کاربران درباره یک محصول یا خدمت سؤال می‌کنند، چه برندهایی معرفی می‌شوند.</p>
           </div>
-
           <div class="geo-row">
             <span>02</span>
             <p>منابع و سایت‌هایی را بررسی می‌کنیم که ابزارهای هوش مصنوعی از آن‌ها اطلاعات می‌گیرند یا به آن‌ها ارجاع می‌دهند.</p>
           </div>
-
           <div class="geo-row">
             <span>03</span>
             <p>اطلاعات و محتوای برند را بررسی می‌کنیم تا معرفی محصولات و خدمات روشن‌تر و قابل استنادتر باشد.</p>
           </div>
-
           <div class="geo-row">
             <span>04</span>
             <p>در بازه‌های مختلف، وضعیت حضور برند را بررسی و تغییرات آن را مقایسه می‌کنیم.</p>
           </div>
-
         </div>
       </div>
     </section>
 
     <!-- APPROACH -->
-
     <section class="approach">
       <div class="container">
-
         <div class="section-title reveal">
           <span class="eyebrow">WORKING APPROACH</span>
           <h2>هر پروژه از کجا شروع می‌شود؟</h2>
@@ -1371,7 +1103,6 @@
         </div>
 
         <div class="approach-grid">
-
           <div class="approach-item reveal">
             <span>01 / ANALYZE</span>
             <h3>اول بررسی می‌کنیم</h3>
@@ -1400,16 +1131,13 @@
               و کدام بخش به اصلاح بیشتری نیاز دارد.
             </p>
           </div>
-
         </div>
       </div>
     </section>
 
     <!-- EXPERIENCE -->
-
     <section class="experience">
       <div class="container experience-grid">
-
         <div class="reveal">
           <span class="eyebrow">EXPERIENCE</span>
           <h2>تجربه و زمینه فعالیت</h2>
@@ -1423,14 +1151,12 @@
         </div>
 
         <div class="reveal">
-          <span class="eyebrow">TOOLS & PLATFORMS</span>
+          <span class="eyebrow">TOOLS &amp; PLATFORMS</span>
           <h2>ابزارها</h2>
-
           <p>
             ابزارهایی که برای بررسی وضعیت سایت، تحلیل داده‌ها
             و اجرای فعالیت‌های دیجیتال استفاده می‌شوند.
           </p>
-
           <div class="tools">
             <span>Google Search Console</span>
             <span>Google Analytics</span>
@@ -1441,62 +1167,37 @@
             <span>Marketplace Platforms</span>
           </div>
         </div>
-
       </div>
     </section>
 
     <!-- CONTACT -->
-
     <section class="contact" id="contact">
       <div class="container contact-grid">
-
         <div>
           <span class="eyebrow">CONTACT</span>
           <h2>درباره پروژه‌تان صحبت کنیم.</h2>
-
           <p class="contact-description">
             اگر برای بهبود سایت، جذب مخاطب، توسعه فروش آنلاین
             یا بازاریابی دیجیتال به همکاری نیاز دارید،
             می‌توانید از راه‌های زیر با ما در ارتباط باشید.
           </p>
-
-          <a class="phone" href="tel:+989002718999">
-            +98 900 271 8999
-          </a>
+          <a class="phone" href="tel:+989002718999">+98 900 271 8999</a>
         </div>
 
         <div class="contact-links">
-
-          <a class="contact-link"
-             href="https://www.linkedin.com/in/arshia-molaei-seo/"
-             target="_blank"
-             rel="noopener noreferrer">
-            <span>LinkedIn</span>
-            <span>↗</span>
+          <a class="contact-link" href="https://www.linkedin.com/in/arshia-molaei-seo/" target="_blank" rel="noopener noreferrer">
+            <span>LinkedIn</span><span>↗</span>
           </a>
-
-          <a class="contact-link"
-             href="https://ponisha.ir/profile/ArshiaMolaei"
-             target="_blank"
-             rel="noopener noreferrer">
-            <span>Ponisha</span>
-            <span>↗</span>
+          <a class="contact-link" href="https://ponisha.ir/profile/ArshiaMolaei" target="_blank" rel="noopener noreferrer">
+            <span>Ponisha</span><span>↗</span>
           </a>
-
           <a class="contact-link" href="tel:+989002718999">
-            <span>تماس تلفنی</span>
-            <span>↗</span>
+            <span>تماس تلفنی</span><span>↗</span>
           </a>
-
           <a class="contact-link" href="sms:+989002718999">
-            <span>ارسال پیامک</span>
-            <span>↗</span>
+            <span>ارسال پیامک</span><span>↗</span>
           </a>
-
-          <a class="contact-link"
-             href="https://wa.me/989002718999"
-             target="_blank"
-             rel="noopener noreferrer">
+          <a class="contact-link" href="https://wa.me/989002718999" target="_blank" rel="noopener noreferrer">
             <span>
               <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M20.52 3.48A11.8 11.8 0 0 0 12.1 0C5.55 0 .22 5.33.22 11.89c0 2.1.55 4.15 1.6 5.95L.12 24l6.31-1.65a11.9 11.9 0 0 0 5.67 1.44h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.17-1.24-6.15-3.48-8.42ZM12.1 21.77h-.01a9.85 9.85 0 0 1-5.02-1.37l-.36-.21-3.75.98 1-3.65-.23-.38a9.84 9.84 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89a9.82 9.82 0 0 1 7 2.9 9.82 9.82 0 0 1 2.9 7c0 5.46-4.44 9.9-9.92 9.9Zm5.43-7.41c-.3-.15-1.77-.87-2.05-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.47-2.4-1.49-.89-.79-1.49-1.77-1.67-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.02-1.05 2.49s1.08 2.89 1.23 3.09c.15.2 2.13 3.25 5.16 4.56.72.31 1.28.5 1.72.64.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"/>
@@ -1505,7 +1206,6 @@
             </span>
             <span>↗</span>
           </a>
-
         </div>
       </div>
     </section>
@@ -1515,14 +1215,12 @@
   <footer class="footer">
     <div class="footer-inner">
       <span class="footer-name">ARSHIA MOLAEI</span>
-      <span>SEO & DIGITAL MARKETING</span>
+      <span>SEO &amp; DIGITAL MARKETING</span>
       <span>© <span id="year"></span> ALL RIGHTS RESERVED</span>
     </div>
   </footer>
 
   <script>
-    /* REVEAL ANIMATION */
-
     const revealElements = document.querySelectorAll(".reveal");
 
     if ("IntersectionObserver" in window) {
@@ -1533,26 +1231,14 @@
             observer.unobserve(entry.target);
           }
         });
-      }, {
-        threshold: 0.12
-      });
+      }, { threshold: 0.12 });
 
-      revealElements.forEach(element => {
-        revealObserver.observe(element);
-      });
+      revealElements.forEach(el => revealObserver.observe(el));
     } else {
-      revealElements.forEach(element => {
-        element.classList.add("visible");
-      });
+      revealElements.forEach(el => el.classList.add("visible"));
     }
 
-
-    /* HORIZONTAL SLIDE MOVEMENT */
-
-    const horizontalSections = [
-      ...document.querySelectorAll(".horizontal-section")
-    ];
-
+    const horizontalSections = [...document.querySelectorAll(".horizontal-section")];
     const mobileQuery = window.matchMedia("(max-width: 650px)");
     const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -1577,11 +1263,7 @@
         if (useNativeScroll()) {
           section.style.height = "auto";
           track.style.transform = "none";
-
-          if (progress) {
-            progress.style.width = "0%";
-          }
-
+          if (progress) progress.style.width = "0%";
           return;
         }
 
@@ -1589,59 +1271,35 @@
 
         const viewportWidth = windowElement.clientWidth;
         const trackWidth = track.scrollWidth;
-
         const distance = Math.max(0, trackWidth - viewportWidth);
 
-        section.style.height =
-          `${window.innerHeight + distance}px`;
+        section.style.height = `${window.innerHeight + distance}px`;
 
-        horizontalItems.push({
-          section,
-          track,
-          progress,
-          distance
-        });
+        horizontalItems.push({ section, track, progress, distance });
       });
 
       updateHorizontalSections();
     }
 
     function updateHorizontalSections() {
-      if (useNativeScroll()) {
-        ticking = false;
-        return;
-      }
+      if (useNativeScroll()) { ticking = false; return; }
 
       horizontalItems.forEach(item => {
         const rect = item.section.getBoundingClientRect();
-
-        const scrollDistance =
-          item.section.offsetHeight - window.innerHeight;
+        const scrollDistance = item.section.offsetHeight - window.innerHeight;
 
         if (scrollDistance <= 0 || item.distance <= 0) {
           item.track.style.transform = "translate3d(0, 0, 0)";
           return;
         }
 
-        const progressValue = Math.min(
-          Math.max(-rect.top / scrollDistance, 0),
-          1
-        );
-
+        const progressValue = Math.min(Math.max(-rect.top / scrollDistance, 0), 1);
         const movement = item.distance * progressValue;
 
-        /*
-          حرکت به سمت راست:
-          مقدار مثبت translateX کل نوار را به سمت راست می‌برد.
-          اسلاید اول از سمت راست خارج و اسلاید بعدی از سمت چپ وارد دید می‌شود.
-        */
-
-        item.track.style.transform =
-          `translate3d(${movement}px, 0, 0)`;
+        item.track.style.transform = `translate3d(${movement}px, 0, 0)`;
 
         if (item.progress) {
-          item.progress.style.width =
-            `${progressValue * 100}%`;
+          item.progress.style.width = `${progressValue * 100}%`;
         }
       });
 
@@ -1650,21 +1308,15 @@
 
     function requestHorizontalUpdate() {
       if (ticking) return;
-
       ticking = true;
       window.requestAnimationFrame(updateHorizontalSections);
     }
 
-    window.addEventListener("scroll", requestHorizontalUpdate, {
-      passive: true
-    });
+    window.addEventListener("scroll", requestHorizontalUpdate, { passive: true });
 
     window.addEventListener("resize", () => {
       clearTimeout(resizeTimer);
-
-      resizeTimer = setTimeout(() => {
-        setupHorizontalSections();
-      }, 150);
+      resizeTimer = setTimeout(setupHorizontalSections, 150);
     });
 
     window.addEventListener("load", setupHorizontalSections);
@@ -1675,12 +1327,7 @@
 
     setupHorizontalSections();
 
-
-    /* FOOTER YEAR */
-
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-
+    document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 
 </body>
